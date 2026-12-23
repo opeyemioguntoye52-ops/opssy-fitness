@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Archivo", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-obsidian: #0c0c0c;
+  --color-surface: #141414;
+  --color-surface-elevated: #1b1b1b;
+  --color-signal: #e84f1a;
+  --color-signal-hover: #cf4212;
+  --color-ink-muted: #a0a0a0;
+  --color-ink-subtle: #8c8c8c;
+  --color-rule: rgba(255, 255, 255, 0.09);
+}
+
+@layer base {
+  html {
+    background-color: #0c0c0c;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    scroll-padding-top: 84px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Crisp custom scrollbars for dark editorial surfaces */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c0c0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2b2b;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+/* Visible focus rings for keyboard navigation */
+:focus-visible {
+  outline: 2px solid #e84f1a;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

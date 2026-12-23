@@ -1,0 +1,6 @@
+{
+  "name": "Iron & Form Club",
+  "description": "Structured strength, conditioning, and small-group coaching in Lekki Phase 1, Lagos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
